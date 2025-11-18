@@ -1,0 +1,17 @@
+{
+    "rpcURL": "http://localhost:9292",
+    "rpcUser": "bitcoin",
+    "rpcPassword": "bitcoin",
+    "coinbaseAddress": "mr8rVpTUDoFZmcKSJPebezc474o8wrieiB",
+    "coinbaseMessage": "/BiglyWinnings/",
+    "intensity": 18,
+    "threadsPerGroup": 256,
+    "numGroups": 4096,
+    "maxGPUUsagePercent": 30,
+    "thermalThrottle": true,
+    "pauseBetweenBatches": 0,
+    "showHashrate": true,
+    "hashRateInterval": 30,
+    "verboseLogging": false,
+    "quietMode": true
+}
